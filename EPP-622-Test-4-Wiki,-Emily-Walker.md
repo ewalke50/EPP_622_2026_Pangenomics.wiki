@@ -118,3 +118,58 @@ for p in ${P[@]}; do
 ```
 
 ## Step 4: Visualizations 
+
+## 2D visualizations with each set of parameters: 
+
+p75_s1000_k51_b10000
+<img width="1550" height="802" alt="image" src="https://github.com/user-attachments/assets/2bc16e87-7e96-44ec-ad41-ec309b1187b4" />
+
+p75_s1000_k51_b5000
+<img width="1550" height="828" alt="image" src="https://github.com/user-attachments/assets/c280ab2c-9152-4863-8262-ef5f1963bf8e" />
+
+p75_s500_k51_b10000
+<img width="1554" height="746" alt="image" src="https://github.com/user-attachments/assets/ad5f9a7c-7da9-458f-bee7-d306cddad34a" />
+
+p75_s500_k51_b5000
+<img width="1552" height="758" alt="image" src="https://github.com/user-attachments/assets/a4b80137-1757-4b5b-bc12-0963f2b34667" />
+
+p90_s1000_k51_b10000
+<img width="1550" height="776" alt="image" src="https://github.com/user-attachments/assets/961921cc-c31c-409c-9cd8-3992f11a0525" />
+
+p90_s1000_k51_b5000
+<img width="1552" height="864" alt="image" src="https://github.com/user-attachments/assets/859f27d0-d7fd-4a95-a35a-2583ce384513" />
+
+p90_s500_k51_b10000
+<img width="1552" height="922" alt="image" src="https://github.com/user-attachments/assets/f61f94bc-56ad-48ab-bf70-b5b62cd2acac" />
+
+p90_s500_k51_b5000
+<img width="1552" height="818" alt="image" src="https://github.com/user-attachments/assets/fe010de8-8e2a-4be3-a25a-436269291c59" />
+
+### Notes:
+
+* Block length (b) had the strongest impact on graph complexity 
+
+  -> Sum path-node distance is drastically reduced by changing b=5000 to b=10000, all else equal (e.g., nucleotide smooth sum path-node distance in
+     p75_s500_k51_b5000 = 105.48 vs. p75_s500_k51_b10000 = 10.35)
+
+  -> Mean link length is also greatly reduced after increasing block length (e.g., nucleotide smooth mean link length in p75_s500_k51_b5000 = 1,156.26
+     vs. p75_s500_k51_b10000 = 192.53)
+
+  -> Number of nodes and edges also reduced (by 10-30K for each set of runs)
+
+  ->2D and 1D graphs with b=10000 look visually much more simplified than b=5000
+
+* Changing p had little impact on length, nodes, and edges
+* Increasing s from 500 to 1000 slightly reduced the length but increased the number of nodes and edges 
+
+## Step 5: Persephone
+
+### Notes
+
+* The entire region looks highly syntenic between White and Green Ash.
+
+* There looks to be a ~7kb inversion between White and Green Ash (near 27.37M in White and 26.64M in Green) - synteny block flips
+<img width="1580" height="692" alt="image" src="https://github.com/user-attachments/assets/317af4df-285e-4d66-8a56-09910c69a2e7" />
+
+* There looks to be an insertion 
+<img width="1624" height="650" alt="image" src="https://github.com/user-attachments/assets/49c8eee0-7181-48b0-b557-13091a1a60ce" />
