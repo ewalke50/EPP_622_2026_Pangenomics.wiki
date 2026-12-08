@@ -23,8 +23,6 @@ cp /lustre/isaac24/proj/UTK0505/test4_pangenome_data/GreenAsh_hap1_Chr17_2543200
 cp /lustre/isaac24/proj/UTK0505/test4_pangenome_data/OregonAsh_hap1_Chr08_12591000-14271000.fasta .
 cp /lustre/isaac24/proj/UTK0505/test4_pangenome_data/WhiteAsh_hap1_Chr17_26335000-27288000.fasta .
 
-# activate conda environment (svs) from class
-conda activate svs
 ```
 
 ## Step 1: Download PGGB Container
