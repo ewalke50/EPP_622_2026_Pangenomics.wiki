@@ -119,7 +119,7 @@ Full path to all my outputs:
 
 ## Step 4: Visualizations 
 
-## 2D visualizations with each set of parameters: 
+### 2D visualizations with each set of parameters: 
 
 p75_s1000_k51_b10000
 <img width="1550" height="802" alt="image" src="https://github.com/user-attachments/assets/2bc16e87-7e96-44ec-ad41-ec309b1187b4" />
